@@ -52,7 +52,7 @@ An interactive web application that displays various smart city services across 
 - Node.js and npm installed on your system
 - A modern web browser (Chrome, Firefox, Safari, or Edge)
 
-### Running the Project
+### Running the Project Locally
 
 1. Clone or download this repository
 2. Enter project directory:
@@ -68,6 +68,12 @@ An interactive web application that displays various smart city services across 
    serve .
    ```
 5. Open your web browser and navigate to `http://localhost:3000`
+
+## OR
+
+- Go to this link: https://n1hall.github.io/
+
+---
 
 ### Using the Application
 
